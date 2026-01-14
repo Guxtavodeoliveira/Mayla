@@ -18,9 +18,49 @@ html {
 }
 
 body {
-  margin-bottom: 60px;
 }
+
 
 .logo-mayla{
     height: 40px
 }
+
+.sidebar {
+    width: 200px;
+    border-right: 1px solid #ccc;
+    padding: 10px;
+    background-color: #f7f5f2;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.app-container{
+    height: 100vh;
+    display: flex;
+    margin-top: 67px;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background-color: #fcfaf8;
+}
+
+.btn-sidebar-ativo:hover,
+.btn-sidebar-ativo:hover a,
+.btn-sidebar-ativo:hover i {
+    color: white !important;
+    background-image: linear-gradient(#bb6b25, #995420);
+    border-radius: 5px;
+    height: 30px;
+    display:block;
+
+}
+
+.sidebar a {
+    color: #756c61 !important;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
