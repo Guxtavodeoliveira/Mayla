@@ -55,7 +55,6 @@ body {
     border-radius: 5px;
     height: 30px;
     display:block;
-
 }
 
 .sidebar a {
@@ -64,3 +63,37 @@ body {
     margin-left: 10px;
 }
 
+.card-grid {
+    display: grid;
+    background-color: white;
+    overflow: auto;
+    height: 80%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    border: thin;
+}
+
+.btn-marrom {
+    background-color: #bb6b25;
+    border-radius: 5px;
+    display: flex;
+    color: white !important;
+    text-decoration: none;
+    height: 40px;
+    width: 150px;
+    align-items: center;
+    justify-content: space-evenly
+}
+
+.btn-verde {
+    background-color: #498d65;
+    border-radius: 5px;
+    display: flex;
+    color: white !important;
+    text-decoration: none;
+    height: 40px;
+    width: 150px;
+    align-items: center;
+    justify-content: space-evenly
+}
