@@ -1,0 +1,37 @@
+﻿<header>
+    <div style="display: flex; position: relative;">
+
+        <div>
+            <h1 style="font-size:20px;"><b>Serviços</b></h1>
+            <p style="color: #756c61">Gerencie os serviços oferecidos pelo PetShop</p>
+        </div>
+
+        <div class="font-monospace" style="position: absolute; right: 20px; bottom:20px">
+            <a class="btn-verde" asp-controller="account" asp-action="profile">
+                + Novo Serviço
+            </a>
+        </div>
+
+    </div>
+
+
+    <div class="card-grid" style="display: flex">
+
+        <input style="width:80%; margin-right:20px; display:flex ; background-color:#f7f5f2" type="text" id="searchTuto" placeholder="Buscar serviço..." class="form-control">
+
+        <select class="font-monospace" name="data" id="searchData" style="background-color:#f7f5f2; width:155px; margin-right: 20px; border-radius: 7px; border-color: #d3d8dd; color: #756c61">
+            <option value="Categorias">Categorias</option>
+            <option value="Banho">Banho</option>
+            <option value="Tosa">Tosa</option>
+            <option value="Veterinário">Veterinário</option>
+            <option value="Estética">Estética</option>
+        </select>
+        
+        <select class="font-monospace" name="status" id="searchStatus" style="background-color: #f7f5f2; width:155px; border-radius: 7px; border-color: #d3d8dd; color:#756c61">
+            <option value="Status">Status</option>
+            <option value="Ativo">Ativo</option>
+            <option value="Inativo">Inativo</option>
+        </select>
+
+    </div>
+</header>
