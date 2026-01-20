@@ -1,0 +1,44 @@
+﻿<header>
+    <div style="display: flex; position: relative;">
+
+        <div>
+            <h1 style="font-size:20px;"><b>Produtos</b></h1>
+            <p style="color: #756c61">Gerencie o catálogo de produtos do pet shop</p>
+        </div>
+
+        <div class="font-monospace" style="position: absolute; right: 20px; bottom:20px">
+            <a class="btn-verde" asp-controller="account" asp-action="profile">
+                + Novo Produto
+            </a>
+        </div>
+
+    </div>
+
+
+    <div class="card-grid" style="display: flex">
+
+        <input style="width:80%; margin-right:20px; display:flex ; background-color:#f7f5f2" type="text" id="searchTuto" placeholder="Buscar por nome ou código..." class="form-control">
+
+        <select class="font-monospace" name="data" id="searchData" style="background-color:#f7f5f2; width:155px; margin-right: 20px; border-radius: 7px; border-color: #d3d8dd; color: #756c61">
+            <option value="Categorias">Categorias</option>
+            <option value="Alimentacao">Alimentação</option>
+            <option value="Higiene">Higiene</option>
+            <option value="Brinquedos">Brinquedos</option>
+            <option value="Acessorios">Acessórios</option>
+        </select>
+
+        <select class="font-monospace" name="status" id="searchStatus" style="background-color: #f7f5f2; width:155px; margin-right:20px; border-radius: 7px; border-color: #d3d8dd; color:#756c61">
+            <option value="Status">Status</option>
+            <option value="Ativo">Ativo</option>
+            <option value="Inativo">Inativo</option>
+        </select>
+
+        <select class="font-monospace" name="data" id="searchEstoque" style="background-color: #f7f5f2; width: 155px; border-radius:7px; border-color: #d3d8dd; color: #756c61">
+            <option value="Todos Estoques">Todos Estoques</option>
+            <option value="Sem Estoque">Em Estoque</option>
+            <option value="Estoque Baixo">Estoque Baixo</option>
+            <option value="Sem Estoque">Sem Estoque</option>
+        </select>
+
+    </div>
+</header>
