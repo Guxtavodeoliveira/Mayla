@@ -97,3 +97,33 @@ body {
     align-items: center;
     justify-content: space-evenly
 }
+
+.btn-salvar {
+    background-color: #498d65;
+    border-radius: 5px;
+    display: flex;
+    color: white !important;
+    text-decoration: none;
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: space-evenly
+}
+
+.btn-cancelar {
+    background-color: #bb6b25;
+    border-radius: 5px;
+    display: flex;
+    color: white !important;
+    text-decoration: none;
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: space-evenly
+}
+
+.btn-acoes{
+    gap: 10px;
+    display: flex;
+    
+}
